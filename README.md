@@ -15,7 +15,7 @@ Subjects
 
 ⚙️ Installation & Setup
 1. Clone Repository
-git clone https://github.com/your-username/AI-Smart-Timetable-Generator.git
+git clone https://github.com/SahityaJiya/AI-Smart-Timetable-Generator.git
 cd AI-Smart-Timetable-Generator
 2. Install Dependencies
 3. Run Project
